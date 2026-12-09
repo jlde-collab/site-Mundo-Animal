@@ -6,6 +6,7 @@
 <title>Pet Shop Mundo Animal em Nova Mutum - MT | Banho e Tosa, Veterinário e Spa Day</title>
 <meta name="description" content="Pet Shop Mundo Animal em Nova Mutum - MT: banho e tosa, spa day, consultório veterinário, vacinas e loja pet. Av. dos Uirapurus, 477 N. Agende pelo WhatsApp.">
 <link rel="canonical" href="https://jlde-collab.github.io/site-Mundo-Animal/">
+<link rel="icon" href="https://jlde-collab.github.io/site-Mundo-Animal/logo-mundo-animal.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pet Shop Mundo Animal em Nova Mutum - MT">
 <meta property="og:description" content="Banho e tosa, spa day, consultório veterinário, vacinas e loja pet. Av. dos Uirapurus, 477 N, Nova Mutum - MT.">
@@ -13,6 +14,9 @@
 <meta property="og:image" content="https://jlde-collab.github.io/site-Mundo-Animal/logo-mundo-animal.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"PetStore","name":"Pet Shop Mundo Animal","description":"Pet shop em Nova Mutum - MT: banho e tosa, spa day, consultório veterinário, vacinas e loja pet.","url":"https://jlde-collab.github.io/site-Mundo-Animal/","telephone":"+55 65 99211-2662","image":"https://jlde-collab.github.io/site-Mundo-Animal/logo-mundo-animal.png","address":{"@type":"PostalAddress","streetAddress":"Av. dos Uirapurus, 477 N","addressLocality":"Nova Mutum","addressRegion":"MT","postalCode":"78450-000","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"11:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"13:00","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:30","closes":"11:00"}],"sameAs":["https://www.instagram.com/petshopmundoanimalnm","https://www.facebook.com/petshopmundoanimalnovamutummt/"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Pet Shop Mundo Animal","alternateName":"Mundo Animal Nova Mutum","url":"https://jlde-collab.github.io/site-Mundo-Animal/"}
 </script>
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,6 +43,7 @@
   .kenburns{ animation:kenburns 12s ease-in-out infinite alternate; }
   .play-btn{ transition:transform .2s; }
   .play-btn:hover{ transform:scale(1.08); }
+  #scroll-progress{ position:absolute; left:0; bottom:-4px; height:4px; width:0; background:#FF6B2C; transition:width .1s linear; }
   @media (max-width:768px){
     /* Hero no celular: texto todo em cima do vídeo, igual na web, só com proporções menores */
     .hero-video{ height:100vh !important; height:100svh !important; min-height:640px !important; }
@@ -77,6 +82,7 @@
     </nav>
     <a href="https://wa.me/5565992112662?text=Ol%C3%A1%20Mundo%20Animal!%20Quero%20agendar%20um%20hor%C3%A1rio%20para%20o%20meu%20pet." target="_blank" rel="noopener" class="bg-[#C6FF3E] text-[#0F2A1D] font-extrabold text-sm px-4 sm:px-5 py-2.5 rounded-full border-2 border-[#0F2A1D] shadow-[3px_3px_0_#C6FF3E] hover:translate-y-[-2px] transition">Agendar 💬</a>
   </div>
+  <div id="scroll-progress"></div>
 </header>
 
 <!-- HERO — VÍDEO -->
@@ -203,7 +209,6 @@
         </div>
       </article>
     </div>
-    <p class="text-center text-sm text-black/50 mt-8">Imagens ilustrativas da galeria gratuita Pexels — trocar pelas fotos reais do Mundo Animal antes de publicar.</p>
   </div>
 </section>
 
@@ -252,7 +257,6 @@
           <source src="video-loja.mp4" type="video/mp4">
         </video>
       </div>
-      <p class="text-center text-sm text-black/50 mt-4">🎬 Vídeo real da loja — roda sozinho em loop, sem precisar clicar.</p>
     </div>
   </div>
 </section>
@@ -298,7 +302,6 @@
     <div class="text-white text-center sm:text-left">
       <span class="bg-[#FF6B2C] font-extrabold text-xs tracking-widest px-4 py-2 rounded-full sticker">🎬 VÍDEO REAL DA LOJA</span>
       <h3 class="display font-extrabold text-3xl sm:text-4xl mt-4">Ela veio andando<br>direto pra câmera 😻</h3>
-      <p class="text-white/75 mt-3">Os vídeos rodam sozinhos em loop, sem precisar clicar — é só abrir o site e assistir.</p>
       <p class="text-white/50 text-sm mt-4">A turminha tá sempre por aqui — segue no Instagram pra acompanhar o dia a dia deles.</p>
     </div>
   </div>
@@ -348,15 +351,19 @@
           </div>
           <button id="pet-book" type="button" class="sm:col-span-2 bg-[#FF6B2C] text-white font-extrabold text-lg py-4 rounded-full border-2 border-black shadow-[4px_4px_0_#0F2A1D] hover:translate-y-[-2px] transition">Enviar no WhatsApp →</button>
         </form>
-        <p class="text-center text-sm text-black/50 mt-4">Sem cadastro, sem senha, sem enrolação. Cai direto no WhatsApp da loja.</p>
       </div>
     </div>
 
-    <!-- Depoimentos placeholder -->
-    <div class="grid sm:grid-cols-3 gap-4 mt-10">
-      <div class="bg-white/10 border border-white/20 rounded-3xl p-6"><p class="text-[#C6FF3E]">★★★★★</p><p class="italic text-white/85 mt-2">“[PREENCHER — depoimento real de um tutor]”</p><p class="font-bold text-sm mt-3">[PREENCHER — Nome do tutor e do pet]</p></div>
-      <div class="bg-white/10 border border-white/20 rounded-3xl p-6"><p class="text-[#C6FF3E]">★★★★★</p><p class="italic text-white/85 mt-2">“[PREENCHER — depoimento real de um tutor]”</p><p class="font-bold text-sm mt-3">[PREENCHER — Nome do tutor e do pet]</p></div>
-      <div class="bg-white/10 border border-white/20 rounded-3xl p-6"><p class="text-[#C6FF3E]">★★★★★</p><p class="italic text-white/85 mt-2">“[PREENCHER — depoimento real de um tutor]”</p><p class="font-bold text-sm mt-3">[PREENCHER — Nome do tutor e do pet]</p></div>
+    <!-- Avaliações do Google -->
+    <div class="mt-12 text-center">
+      <span class="bg-[#C6FF3E] text-[#0F2A1D] font-extrabold text-xs tracking-widest px-4 py-2 rounded-full">AVALIAÇÕES NO GOOGLE</span>
+      <h3 class="display font-extrabold text-3xl sm:text-4xl mt-4">Nota 5,0 ★★★★★</h3>
+      <p class="text-white/70 mt-2">O que os tutores dizem do Mundo Animal.</p>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-4 mt-8">
+      <div class="bg-white/10 border border-white/20 rounded-3xl p-6"><p class="text-[#C6FF3E]">★★★★★</p><p class="italic text-white/85 mt-2">“Atendimento nota 1.000.00. Compro sempre lá ração golden formula mini bits Senior e outras coisas para meus filhos de 4 🐾 🐾 patas kkk”</p><p class="font-bold text-sm mt-3">Sandra Regina</p><p class="text-white/50 text-xs mt-1">Avaliação no Google</p></div>
+      <div class="bg-white/10 border border-white/20 rounded-3xl p-6"><p class="text-[#C6FF3E]">★★★★★</p><p class="italic text-white/85 mt-2">“Lugar maravilhoso! Minha Lola se sente em casa aqui! Equipe 100% e os melhores acessórios da cidade.”</p><p class="font-bold text-sm mt-3">Eduardo Ferlin</p><p class="text-white/50 text-xs mt-1">Avaliação no Google</p></div>
+      <div class="bg-white/10 border border-white/20 rounded-3xl p-6"><p class="text-[#C6FF3E]">★★★★★</p><p class="italic text-white/85 mt-2">“O melhor PetShop da cidade, atenciosos. Julieta Ama os sábados dela, parabéns pelo atendimento.”</p><p class="font-bold text-sm mt-3">Jovaci Silva</p><p class="text-white/50 text-xs mt-1">Avaliação no Google</p></div>
     </div>
   </div>
 </section>
@@ -380,7 +387,6 @@
         <a href="https://wa.me/5565992112662" target="_blank" rel="noopener" class="bg-[#0F2A1D] text-white font-extrabold px-6 py-3.5 rounded-full">Chamar no WhatsApp</a>
         <a href="https://www.google.com/maps/search/?api=1&query=Pet+Shop+Mundo+Animal+Av.+dos+Uirapurus+477+N+Nova+Mutum+MT" target="_blank" rel="noopener" class="border-2 border-black font-extrabold px-6 py-3.5 rounded-full">Abrir no Maps →</a>
       </div>
-      <p class="text-xs text-black/45 mt-5">Telefone confirmado no Google: (65) 99211-2662. Em outro cadastro aparece também (65) 99996-9234 — confirmar o oficial com a loja antes de publicar.</p>
     </div>
     <div class="rounded-[2rem] overflow-hidden border-2 border-black relative min-h-[320px]">
       <img src="https://images.pexels.com/photos/1170986/pexels-photo-1170986.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Gato descansando" class="absolute inset-0 w-full h-full object-cover">
@@ -426,6 +432,16 @@ document.getElementById('pet-book').addEventListener('click', () => {
   const msg = 'Olá Mundo Animal! Sou tutor(a) do(a) ' + name + ' (' + type + '). Quero agendar: ' + service + ' — data preferida: ' + date + '.';
   window.open('https://wa.me/5565992112662?text=' + encodeURIComponent(msg), '_blank');
 });
+
+// Barra de progresso da rolagem no cabeçalho
+const scrollBar = document.getElementById('scroll-progress');
+function updateScrollBar(){
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  scrollBar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+}
+window.addEventListener('scroll', updateScrollBar, {passive:true});
+updateScrollBar();
 </script>
 </body>
 </html>
